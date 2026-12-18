@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "screenshotjournal",
+  "version": "${version}",
+  "name": "Screenshot Journal",
+  "description": "Turn your screenshots into a journal with notes, tags, and world details.",
+  "authors": [
+    "Screenshot Journal contributors"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.screenshotjournal.ScreenshotJournalClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": ">=26.1 <26.5",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

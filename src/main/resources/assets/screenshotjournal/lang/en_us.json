@@ -1,0 +1,7 @@
+{
+  "key.category.screenshotjournal.main": "Screenshot Journal",
+  "key.screenshotjournal.open": "Open Journal",
+  "gui.screenshotjournal.title": "Screenshot Journal",
+  "gui.screenshotjournal.detail.title": "Screenshot Details",
+  "message.screenshotjournal.saved": "Saved to Screenshot Journal: %s"
+}
