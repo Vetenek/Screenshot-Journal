@@ -8,6 +8,7 @@
     "Screenshot Journal contributors"
   ],
   "license": "MIT",
+  "icon": "assets/screenshotjournal/icon.png",
   "environment": "client",
   "entrypoints": {
     "client": [
